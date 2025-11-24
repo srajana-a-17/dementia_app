@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312873045434",
+    "project_id": "dismentia-app",
+    "storage_bucket": "dismentia-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312873045434:android:af4347634a9e840eba6183",
+        "android_client_info": {
+          "package_name": "com.example.dismentia_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfOamSVHat7pkM0c-F7UzaZETHTHq9btg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
